@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <meta name="description" content="A little Christmas surprise, made with love for Rojina: notes, flowers, a letter from Santa and a gallery of favourite moments.">
+   <meta name="theme-color" content="#c62828">
+   <title>Be My Secret Santa — A Surprise for Rojina</title>
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/favicon.png" type="image/png">
+
+   <!--=============== GOOGLE FONTS ===============-->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.5.0/remixicon.css">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/style.css?v=5">
+</head>
+<body>
+   <!--=============== SCROLL PROGRESS ===============-->
+   <div class="progress" aria-hidden="true"><span class="progress__bar" id="progress-bar"></span></div>
+
+   <!--=============== TOP BAR ===============-->
+   <header class="topbar">
+      <div class="topbar__inner">
+         <a href="#opening" class="topbar__logo">Secret Santa <i class="ri-heart-3-fill" aria-hidden="true"></i></a>
+         <div class="topbar__actions">
+            <a href="#moments" class="topbar__link"><i class="ri-images-line" aria-hidden="true"></i><span>Moments</span></a>
+            <button class="topbar__sound" id="sound-toggle" type="button" aria-label="Turn sound on" aria-pressed="false">
+               <i class="ri-volume-mute-line" aria-hidden="true"></i>
+            </button>
+         </div>
+      </div>
+   </header>
+
+   <!--=============== CHAPTER DOTS ===============-->
+   <nav class="dots" aria-label="Chapters">
+      <a href="#opening" class="dots__link is-active" data-dot="opening" data-label="Opening" aria-label="Opening"></a>
+      <a href="#dearest" class="dots__link" data-dot="dearest" data-label="For you" aria-label="For you"></a>
+      <a href="#flowers" class="dots__link" data-dot="flowers" data-label="Flowers" aria-label="Flowers for you"></a>
+      <a href="#letter" class="dots__link" data-dot="letter" data-label="Letter" aria-label="The letter"></a>
+      <a href="#gift" class="dots__link" data-dot="gift" data-label="Gift" aria-label="Santa's gift"></a>
+      <a href="#reindeer" class="dots__link" data-dot="reindeer" data-label="Rudolph" aria-label="Rudolph's message"></a>
+      <a href="#moments" class="dots__link" data-dot="moments" data-label="Moments" aria-label="Our moments gallery"></a>
+      <a href="#finale" class="dots__link" data-dot="finale" data-label="Secret Santa" aria-label="Your Secret Santa is here"></a>
+   </nav>
+
+   <main>
+      <!--==================== 1. OPENING ====================-->
+      <section class="chapter chapter--stripes opening" id="opening">
+         <canvas class="snow" id="snow" aria-hidden="true"></canvas>
+
+         <div class="container opening__inner">
+            <div class="opening__copy">
+               <p class="eyebrow eyebrow--cream"><i class="ri-sparkling-2-fill" aria-hidden="true"></i> Merry Christmas <i class="ri-sparkling-2-fill" aria-hidden="true"></i></p>
+               <h1 class="opening__title">Be my <span class="script">Secret Santa</span> this Christmas</h1>
+               <p class="opening__text">I made a little surprise for you — a few pages, a lot of love, and some of my favourite moments.</p>
+               <a href="#dearest" class="btn btn--red">Open your surprise <i class="ri-gift-2-fill" aria-hidden="true"></i></a>
+            </div>
+
+            <div class="opening__photos" aria-label="Three photos of you">
+               <div class="polaroid-slot" style="--rot:-5deg; --d:.25s">
+                  <figure class="polaroid">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-6-sm.jpg" width="540" height="720" alt="A close selfie of her in a cosy fuzzy winter hat">
+                     <figcaption>cute in every season</figcaption>
+                  </figure>
+               </div>
+               <div class="polaroid-slot" style="--rot:3deg; --d:.4s">
+                  <figure class="polaroid">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-3-sm.jpg" width="540" height="720" alt="She walks through a green field in a black saree">
+                     <figcaption>grace in every step</figcaption>
+                  </figure>
+               </div>
+               <div class="polaroid-slot" style="--rot:-2deg; --d:.55s">
+                  <figure class="polaroid">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-4-sm.jpg" width="540" height="720" alt="She rests on the grass holding pink flowers">
+                     <figcaption>golden hour &#9829;</figcaption>
+                  </figure>
+               </div>
+            </div>
+
+            <a href="#dearest" class="scroll-hint" aria-label="Scroll to the next chapter"><i class="ri-mouse-line" aria-hidden="true"></i><span>scroll</span></a>
+         </div>
+      </section>
+
+      <!--==================== 2. TO MY DEAREST ====================-->
+      <section class="chapter chapter--stripes dearest" id="dearest">
+         <div class="container dearest__inner">
+            <div class="note" data-reveal>
+               <span class="tape tape--wide" aria-hidden="true"></span>
+               <h2 class="note__title">To my <span class="script" data-title>Rojina</span>,</h2>
+               <p class="note__text">Some people make the world softer just by being in it. You are one of them.</p>
+               <p class="note__text">Your laugh is my favourite sound, your smile is my favourite view, and every ordinary day turns into a memory when you are in it. So I made this little page — just for you.</p>
+               <p class="note__sign script">— with all my heart</p>
+               <i class="ri-heart-3-fill note__heart" aria-hidden="true"></i>
+            </div>
+
+            <div class="dearest__photos" aria-label="Two more photos of you">
+               <div class="polaroid-slot" style="--rot:4deg; --d:.15s">
+                  <figure class="polaroid">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-2-sm.jpg" width="540" height="720" loading="lazy" alt="She stands by a rocky hillside in a red top">
+                     <figcaption>a little adventure</figcaption>
+                  </figure>
+               </div>
+               <div class="polaroid-slot" style="--rot:-4deg; --d:.3s">
+                  <figure class="polaroid">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-5-sm.jpg" width="540" height="720" loading="lazy" alt="She pauses on a stairway in a black outfit and looks back">
+                     <figcaption>even the stairs</figcaption>
+                  </figure>
+               </div>
+            </div>
+
+            <a href="#flowers" class="next" aria-label="Next chapter: Flowers for you"><span class="next__label script">next</span><i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+         </div>
+      </section>
+
+      <!--==================== 3. FLOWERS FOR YOU ====================-->
+      <section class="chapter chapter--red flowers" id="flowers">
+         <div class="container flowers__inner">
+            <div class="flowers__card" data-reveal>
+               <button class="bouquet" id="bouquet" type="button" aria-label="Tap the bouquet to send a little love">
+                  <svg viewBox="0 0 240 268" aria-hidden="true" focusable="false">
+                     <defs>
+                        <g id="petal">
+                           <ellipse cx="0" cy="-21" rx="11" ry="19"/>
+                           <ellipse cx="0" cy="-21" rx="11" ry="19" transform="rotate(60)"/>
+                           <ellipse cx="0" cy="-21" rx="11" ry="19" transform="rotate(120)"/>
+                           <ellipse cx="0" cy="-21" rx="11" ry="19" transform="rotate(180)"/>
+                           <ellipse cx="0" cy="-21" rx="11" ry="19" transform="rotate(240)"/>
+                           <ellipse cx="0" cy="-21" rx="11" ry="19" transform="rotate(300)"/>
+                        </g>
+                     </defs>
+
+                     <!-- stems -->
+                     <g fill="none" stroke="#2e7d5b" stroke-width="5" stroke-linecap="round">
+                        <path d="M120 196 C 102 168 82 130 70 90"/>
+                        <path d="M120 196 C 116 160 116 116 122 54"/>
+                        <path d="M120 196 C 140 166 160 130 172 92"/>
+                        <path d="M120 196 C 110 170 100 142 96 118"/>
+                        <path d="M120 196 C 132 172 144 146 150 120"/>
+                     </g>
+
+                     <!-- leaves -->
+                     <g fill="#3d9970">
+                        <ellipse cx="92" cy="168" rx="9" ry="22" transform="rotate(-38 92 168)"/>
+                        <ellipse cx="150" cy="168" rx="9" ry="22" transform="rotate(38 150 168)"/>
+                        <ellipse cx="138" cy="120" rx="8" ry="20" transform="rotate(28 138 120)"/>
+                        <ellipse cx="102" cy="128" rx="8" ry="20" transform="rotate(-28 102 128)"/>
+                     </g>
+
+                     <!-- blooms -->
+                     <g class="bloom bloom--1">
+                        <use href="#petal" fill="#ffd08a" transform="translate(70,84) scale(.92)"/>
+                        <use href="#petal" fill="#fff1cf" transform="translate(70,84) scale(.6) rotate(30)"/>
+                        <circle cx="70" cy="84" r="8" fill="#e9a23b"/>
+                     </g>
+                     <g class="bloom bloom--2">
+                        <use href="#petal" fill="#e05252" transform="translate(122,50) scale(1.02)"/>
+                        <use href="#petal" fill="#f58f86" transform="translate(122,50) scale(.66) rotate(30)"/>
+                        <circle cx="122" cy="50" r="9" fill="#f7c948"/>
+                     </g>
+                     <g class="bloom bloom--3">
+                        <use href="#petal" fill="#f7a8b8" transform="translate(172,88) scale(.9)"/>
+                        <use href="#petal" fill="#fcd3da" transform="translate(172,88) scale(.58) rotate(30)"/>
+                        <circle cx="172" cy="88" r="8" fill="#e9a23b"/>
+                     </g>
+                     <g class="bloom bloom--4">
+                        <use href="#petal" fill="#fff8ee" transform="translate(96,116) scale(.7)"/>
+                        <use href="#petal" fill="#fde3c8" transform="translate(96,116) scale(.46) rotate(30)"/>
+                        <circle cx="96" cy="116" r="6.5" fill="#f2b33d"/>
+                     </g>
+                     <g class="bloom bloom--5">
+                        <use href="#petal" fill="#f28b82" transform="translate(150,120) scale(.7)"/>
+                        <use href="#petal" fill="#fbc4bd" transform="translate(150,120) scale(.46) rotate(30)"/>
+                        <circle cx="150" cy="120" r="6.5" fill="#f7c948"/>
+                     </g>
+
+                     <!-- wrapping paper -->
+                     <path d="M120 262 C 100 232 62 178 34 128 Q 120 160 206 128 C 178 178 140 232 120 262 Z" fill="#fdeedc" stroke="#e7c7a3" stroke-width="3"/>
+                     <path d="M120 262 C 111 222 92 172 70 144 M120 262 C 128 220 148 174 170 144" fill="none" stroke="#eed4b8" stroke-width="3" stroke-linecap="round"/>
+
+                     <!-- ribbon -->
+                     <g>
+                        <ellipse cx="96" cy="212" rx="20" ry="11" transform="rotate(-24 96 212)" fill="#c62828"/>
+                        <ellipse cx="144" cy="212" rx="20" ry="11" transform="rotate(24 144 212)" fill="#c62828"/>
+                        <circle cx="120" cy="214" r="9" fill="#9e1c1c"/>
+                     </g>
+                  </svg>
+                  <span class="bouquet__sparkles" aria-hidden="true"></span>
+               </button>
+
+               <div class="flowers__copy">
+                  <p class="eyebrow eyebrow--red"><i class="ri-flower-line" aria-hidden="true"></i> a little gift</p>
+                  <h2 class="flowers__title"><span class="script">Flowers for you</span></h2>
+                  <p class="flowers__text">These will never wilt and never need water. They will always be in bloom — just like my day when you smile.</p>
+                  <p class="flowers__hint"><i class="ri-cursor-line" aria-hidden="true"></i> Tap the bouquet. It likes you.</p>
+               </div>
+            </div>
+
+            <a href="#letter" class="next next--on-red" aria-label="Next chapter: The letter"><span class="next__label script">next</span><i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+         </div>
+      </section>
+
+      <!--==================== 4. THE LETTER ====================-->
+      <section class="chapter chapter--paper letter" id="letter">
+         <div class="container letter__inner">
+            <article class="letter-card" data-reveal>
+               <span class="letter-card__stamp" aria-hidden="true"><i class="ri-heart-2-fill"></i><b>25</b></span>
+               <h2 class="letter-card__title">My <span class="script" data-title>Rojina</span>,</h2>
+               <p class="letter-card__body" id="letter-body">Merry Christmas, my favourite person. I hope this day brings you everything you wish for and a little more. Thank you for the laughter, the silly talks, the long walks, and all the little moments that became my favourite memories. Never change — stay kind, stay bright, stay exactly who you are. Be very happy, today and always.</p>
+               <div class="letter-card__foot">
+                  <div>
+                     <p class="letter-card__sign script">Yours, always</p>
+                     <p class="letter-card__seal"><i class="ri-heart-3-fill" aria-hidden="true"></i> sealed with love</p>
+                  </div>
+                  <button class="letter-card__replay" id="letter-replay" type="button"><i class="ri-restart-line" aria-hidden="true"></i> Read again</button>
+               </div>
+            </article>
+
+            <a href="#gift" class="next" aria-label="Next chapter: Santa's gift"><span class="next__label script">next</span><i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+         </div>
+      </section>
+
+      <!--==================== 5. SANTA'S GIFT ====================-->
+      <section class="chapter chapter--stripes gift" id="gift">
+         <div class="container gift__inner">
+            <h2 class="gift__title script" data-reveal>Santa got you a gift!</h2>
+            <p class="gift__sub" data-reveal>But first… you have to open it.</p>
+
+            <div class="gift__scene" data-reveal>
+               <svg class="santa" viewBox="0 0 220 236" aria-hidden="true" focusable="false">
+                  <g class="santa__leg">
+                     <rect x="82" y="180" width="18" height="34" rx="9" fill="#2b1b17"/>
+                     <ellipse cx="82" cy="214" rx="17" ry="9" fill="#2b1b17"/>
+                     <rect x="120" y="180" width="18" height="34" rx="9" fill="#2b1b17"/>
+                     <ellipse cx="138" cy="214" rx="17" ry="9" fill="#2b1b17"/>
+                  </g>
+                  <g class="santa__body">
+                     <ellipse cx="110" cy="140" rx="46" ry="52" fill="#e01b1b"/>
+                     <rect x="65" y="146" width="90" height="12" rx="4" fill="#2b1b17"/>
+                     <rect x="101" y="142" width="18" height="20" rx="4" fill="#f7c948"/>
+                     <rect x="106" y="147" width="8" height="10" rx="2" fill="#2b1b17"/>
+                     <circle cx="110" cy="112" r="7" fill="#f7c948"/>
+                  </g>
+                  <g class="santa__arm santa__arm--l">
+                     <rect x="53" y="110" width="20" height="52" rx="10" fill="#e01b1b"/>
+                     <circle cx="63" cy="162" r="10" fill="#ffffff"/>
+                  </g>
+                  <g class="santa__arm santa__arm--r">
+                     <rect x="147" y="110" width="20" height="52" rx="10" fill="#e01b1b"/>
+                     <circle cx="157" cy="162" r="10" fill="#ffffff"/>
+                  </g>
+                  <g class="santa__head">
+                     <circle cx="110" cy="74" r="30" fill="#ffd9b3"/>
+                     <ellipse cx="110" cy="100" rx="34" ry="26" fill="#ffffff"/>
+                     <ellipse cx="98" cy="85" rx="12" ry="7" fill="#ffffff" transform="rotate(10 98 85)"/>
+                     <ellipse cx="122" cy="85" rx="12" ry="7" fill="#ffffff" transform="rotate(-10 122 85)"/>
+                     <circle cx="99" cy="68" r="3.5" fill="#2b1b17"/>
+                     <circle cx="121" cy="68" r="3.5" fill="#2b1b17"/>
+                     <circle cx="110" cy="79" r="6.5" fill="#e8746a"/>
+                     <circle cx="90" cy="80" r="5" fill="#ffb0a3" opacity=".8"/>
+                     <circle cx="130" cy="80" r="5" fill="#ffb0a3" opacity=".8"/>
+                  </g>
+                  <g class="santa__hat">
+                     <path d="M80 46 C 88 18, 110 4, 140 10 C 132 22, 130 34, 140 46 Z" fill="#e01b1b"/>
+                     <rect x="76" y="42" width="68" height="18" rx="9" fill="#ffffff"/>
+                     <circle cx="142" cy="12" r="10" fill="#ffffff"/>
+                  </g>
+               </svg>
+
+               <svg class="giftbox" viewBox="0 0 180 170" aria-hidden="true" focusable="false">
+                  <circle class="giftbox__glow" cx="90" cy="95" r="72" fill="#f7c948"/>
+                  <g class="giftbox__rays" fill="none" stroke="#f7c948" stroke-width="6" stroke-linecap="round">
+                     <path d="M90 6 V 24"/>
+                     <path d="M34 22 L 45 36"/>
+                     <path d="M146 22 L 135 36"/>
+                     <path d="M8 62 L 24 68"/>
+                     <path d="M172 62 L 156 68"/>
+                  </g>
+                  <rect x="32" y="72" width="116" height="78" rx="10" fill="#c62828"/>
+                  <rect x="82" y="72" width="16" height="78" fill="#f7c948"/>
+                  <rect x="32" y="102" width="116" height="14" fill="#f7c948" opacity=".92"/>
+                  <g class="giftbox__lid">
+                     <rect x="24" y="48" width="132" height="28" rx="9" fill="#d32f2f"/>
+                     <rect x="82" y="48" width="16" height="28" fill="#f7c948"/>
+                     <ellipse cx="70" cy="42" rx="18" ry="11" transform="rotate(-20 70 42)" fill="#f7c948"/>
+                     <ellipse cx="110" cy="42" rx="18" ry="11" transform="rotate(20 110 42)" fill="#f7c948"/>
+                     <circle cx="90" cy="46" r="8" fill="#e2a52a"/>
+                  </g>
+                  <g class="giftbox__hearts" fill="#e85d75">
+                     <path class="giftbox__heart giftbox__heart--1" transform="translate(62,62)" d="M0 4 C -6 -3 -14 0 -14 6 C -14 12 -6 16 0 22 C 6 16 14 12 14 6 C 14 0 6 -3 0 4 Z"/>
+                     <path class="giftbox__heart giftbox__heart--2" transform="translate(102,44)" d="M0 4 C -6 -3 -14 0 -14 6 C -14 12 -6 16 0 22 C 6 16 14 12 14 6 C 14 0 6 -3 0 4 Z"/>
+                     <path class="giftbox__heart giftbox__heart--3" transform="translate(128,66)" d="M0 4 C -6 -3 -14 0 -14 6 C -14 12 -6 16 0 22 C 6 16 14 12 14 6 C 14 0 6 -3 0 4 Z"/>
+                  </g>
+               </svg>
+            </div>
+
+            <div class="gift__buttons">
+               <button class="gift__btn gift__btn--no" id="gift-no" type="button">No</button>
+               <button class="gift__btn gift__btn--yes" id="gift-open" type="button">Open it! <i class="ri-gift-fill" aria-hidden="true"></i></button>
+            </div>
+            <p class="gift__note" id="gift-note">Psst… one of these buttons is a little shy.</p>
+
+            <div class="gift__reveal" id="gift-reveal" hidden>
+               <p class="gift__reveal-text">Yay! Your real gift is waiting right around the corner.</p>
+               <a href="#reindeer" class="btn btn--red">Show me my gift <i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== 6. RUDOLPH'S MESSAGE ====================-->
+      <section class="chapter chapter--red reindeer" id="reindeer">
+         <div class="container reindeer__inner">
+            <svg class="reindeer__art" viewBox="0 0 200 226" aria-hidden="true" focusable="false" data-reveal>
+               <g fill="none" stroke="#7a4a2b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M84 72 C 76 54 72 40 72 22"/>
+                  <path d="M74 48 C 62 44 54 36 50 24"/>
+                  <path d="M78 34 C 88 28 94 20 96 10"/>
+                  <path d="M116 72 C 124 54 128 40 128 22"/>
+                  <path d="M126 48 C 138 44 146 36 150 24"/>
+                  <path d="M122 34 C 112 28 106 20 104 10"/>
+               </g>
+               <rect x="56" y="170" width="88" height="44" rx="22" fill="#a5673f"/>
+               <ellipse cx="58" cy="92" rx="17" ry="9" transform="rotate(-28 58 92)" fill="#8a5a36"/>
+               <ellipse cx="142" cy="92" rx="17" ry="9" transform="rotate(28 142 92)" fill="#8a5a36"/>
+               <rect x="54" y="162" width="92" height="20" rx="10" fill="#2e7d5b"/>
+               <rect x="120" y="178" width="18" height="40" rx="8" fill="#2e7d5b"/>
+               <ellipse cx="100" cy="116" rx="44" ry="48" fill="#a5673f"/>
+               <ellipse cx="100" cy="142" rx="27" ry="21" fill="#f4dcc3"/>
+               <circle cx="82" cy="106" r="5.5" fill="#2b1b17"/>
+               <circle cx="118" cy="106" r="5.5" fill="#2b1b17"/>
+               <circle cx="83.5" cy="104" r="1.8" fill="#ffffff"/>
+               <circle cx="119.5" cy="104" r="1.8" fill="#ffffff"/>
+               <ellipse cx="72" cy="128" rx="8" ry="5" fill="#ef8a7a" opacity=".55"/>
+               <ellipse cx="128" cy="128" rx="8" ry="5" fill="#ef8a7a" opacity=".55"/>
+               <circle class="reindeer__nose" cx="100" cy="136" r="10.5" fill="#e63946"/>
+               <circle cx="96.5" cy="132.5" r="3" fill="#ffffff" opacity=".55"/>
+               <path d="M100 147 C 100 156 90 158 84 152 M100 147 C 100 156 110 158 116 152" fill="none" stroke="#7a4a2b" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+
+            <h2 class="reindeer__title script" data-reveal>You don't have a choice</h2>
+            <p class="reindeer__text" data-reveal>Rudolph flew all this way to say: your gift is right around the corner. You are going to see it now.</p>
+            <a href="#moments" class="btn btn--cream" data-reveal>Okay <i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+         </div>
+      </section>
+
+      <!--==================== 7. OUR MOMENTS (GALLERY) ====================-->
+      <section class="chapter chapter--paper moments" id="moments">
+         <div class="container moments__inner">
+            <header class="moments__head" data-reveal>
+               <p class="eyebrow eyebrow--red"><i class="ri-images-line" aria-hidden="true"></i> photo album</p>
+               <h2 class="moments__title">Our <span class="script">Moments</span></h2>
+               <p class="moments__text">A little gallery of my favourite person. Tap any photo to see it bigger.</p>
+            </header>
+
+            <div class="moments__grid" id="moments-grid">
+               <button class="moment" type="button" data-reveal style="--rot:-1.6deg; --d:.05s"
+                  data-full="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/full/moment-1.jpg"
+                  data-caption="Every street feels brighter with you in it."
+                  aria-label="Open photo: Every street feels brighter with you in it">
+                  <span class="moment__frame">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-1-sm.jpg" width="540" height="720" loading="lazy" alt="She walks along a sunny city street with festive flags above">
+                  </span>
+                  <span class="moment__caption script">Every street feels brighter with you in it.</span>
+               </button>
+
+               <button class="moment" type="button" data-reveal style="--rot:1.4deg; --d:.1s"
+                  data-full="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/full/moment-2.jpg"
+                  data-caption="A little adventure, a lot of grace."
+                  aria-label="Open photo: A little adventure, a lot of grace">
+                  <span class="moment__frame">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-2-sm.jpg" width="540" height="720" loading="lazy" alt="She stands by a rocky hillside in a red top, looking over her shoulder">
+                  </span>
+                  <span class="moment__caption script">A little adventure, a lot of grace.</span>
+               </button>
+
+               <button class="moment" type="button" data-reveal style="--rot:-1.2deg; --d:.15s"
+                  data-full="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/full/moment-3.jpg"
+                  data-caption="Elegance in every step."
+                  aria-label="Open photo: Elegance in every step">
+                  <span class="moment__frame">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-3-sm.jpg" width="540" height="720" loading="lazy" alt="She walks through a green field wearing a black saree and golden bangles">
+                  </span>
+                  <span class="moment__caption script">Elegance in every step.</span>
+               </button>
+
+               <button class="moment" type="button" data-reveal style="--rot:1.8deg; --d:.2s"
+                  data-full="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/full/moment-4.jpg"
+                  data-caption="Golden hour, golden you."
+                  aria-label="Open photo: Golden hour, golden you">
+                  <span class="moment__frame">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-4-sm.jpg" width="540" height="720" loading="lazy" alt="She rests on the grass in a black saree, holding pink flowers">
+                  </span>
+                  <span class="moment__caption script">Golden hour, golden you.</span>
+               </button>
+
+               <button class="moment" type="button" data-reveal style="--rot:-1.5deg; --d:.25s"
+                  data-full="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/full/moment-5.jpg"
+                  data-caption="Even a quiet stairway becomes a photoshoot."
+                  aria-label="Open photo: Even a quiet stairway becomes a photoshoot">
+                  <span class="moment__frame">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-5-sm.jpg" width="540" height="720" loading="lazy" alt="She pauses on a stairway in a black outfit and looks back">
+                  </span>
+                  <span class="moment__caption script">Even a quiet stairway becomes a photoshoot.</span>
+               </button>
+
+               <button class="moment" type="button" data-reveal style="--rot:1.3deg; --d:.3s"
+                  data-full="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/full/moment-6.jpg"
+                  data-caption="Winter never looked this warm."
+                  aria-label="Open photo: Winter never looked this warm">
+                  <span class="moment__frame">
+                     <span class="tape" aria-hidden="true"></span>
+                     <img src="https://raw.githubusercontent.com/prince-19-chy/Charismas-/1bed1da5b68b90ee173998a20e997f6aea28b2ea/secret-santa/assets/img/moments/moment-6-sm.jpg" width="540" height="720" loading="lazy" alt="A close selfie of her in a cosy fuzzy winter hat and jacket">
+                  </span>
+                  <span class="moment__caption script">Winter never looked this warm.</span>
+               </button>
+            </div>
+
+            <a href="#finale" class="next" aria-label="Next chapter: Your Secret Santa is here"><span class="next__label script">next</span><i class="ri-arrow-down-line" aria-hidden="true"></i></a>
+         </div>
+      </section>
+
+      <!--==================== 8. SECRET SANTA IS HERE ====================-->
+      <section class="chapter chapter--stripes finale" id="finale">
+         <div class="finale__hearts" aria-hidden="true">
+            <i class="ri-heart-3-fill float-heart" style="--x:8%; --d:0s; --dur:13s; --s:1.1rem"></i>
+            <i class="ri-heart-3-fill float-heart" style="--x:20%; --d:4s; --dur:15s; --s:.8rem"></i>
+            <i class="ri-heart-3-fill float-heart" style="--x:34%; --d:8s; --dur:12s; --s:1.3rem"></i>
+            <i class="ri-heart-3-fill float-heart" style="--x:52%; --d:2s; --dur:16s; --s:.9rem"></i>
+            <i class="ri-heart-3-fill float-heart" style="--x:68%; --d:6s; --dur:13s; --s:1.2rem"></i>
+            <i class="ri-heart-3-fill float-heart" style="--x:82%; --d:1s; --dur:15s; --s:.8rem"></i>
+            <i class="ri-heart-3-fill float-heart" style="--x:93%; --d:9s; --dur:12s; --s:1rem"></i>
+         </div>
+
+         <div class="container finale__inner">
+            <div class="finale__card" data-reveal>
+               <svg class="gnome" viewBox="0 0 200 240" aria-hidden="true" focusable="false">
+                  <rect x="58" y="178" width="84" height="52" rx="24" fill="#b71c1c"/>
+                  <circle cx="48" cy="178" r="12" fill="#f3c19f"/>
+                  <circle cx="152" cy="178" r="12" fill="#f3c19f"/>
+                  <circle cx="100" cy="130" r="30" fill="#f7c9a8"/>
+                  <path d="M42 128 C 40 178 66 214 100 228 C 134 214 160 178 158 128 Q 100 156 42 128 Z" fill="#fffdf7"/>
+                  <path d="M100 6 C 84 48 60 92 34 128 Q 100 152 166 128 C 140 92 116 48 100 6 Z" fill="#c62828"/>
+                  <path d="M100 24 C 86 64 66 98 52 126" fill="none" stroke="#a51e1e" stroke-width="7" stroke-linecap="round" opacity=".55"/>
+                  <circle cx="100" cy="8" r="11" fill="#fffaf2"/>
+                  <ellipse cx="100" cy="135" rx="16" ry="13" fill="#f0a883"/>
+                  <ellipse cx="95" cy="130" rx="5" ry="3.5" fill="#ffffff" opacity=".55"/>
+               </svg>
+
+               <div class="finale__copy">
+                  <p class="eyebrow eyebrow--red"><i class="ri-gift-heart-line" aria-hidden="true"></i> surprise delivery</p>
+                  <h2 class="finale__title">Your <span class="script">Secret Santa</span> is here.</h2>
+                  <p class="finale__text">You are my favourite gift — today and every day. May your days be merry, your heart be light, and all your wishes come true.</p>
+                  <p class="finale__sign script">With love, your Secret Santa &#9829;</p>
+               </div>
+            </div>
+
+            <div class="finale__actions" data-reveal>
+               <a href="#opening" class="btn btn--red"><i class="ri-replay-line" aria-hidden="true"></i> Open it again</a>
+               <button class="btn btn--outline" id="copy-link" type="button"><i class="ri-links-line" aria-hidden="true"></i> <span>Copy link</span></button>
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <p>Made with love <i class="ri-heart-3-fill" aria-hidden="true"></i> Merry Christmas &middot; <span id="year">2026</span></p>
+   </footer>
+
+   <!--==================== PHOTO LIGHTBOX ====================-->
+   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+      <button class="lightbox__btn lightbox__close" id="lightbox-close" type="button" aria-label="Close photo viewer"><i class="ri-close-large-line" aria-hidden="true"></i></button>
+      <button class="lightbox__btn lightbox__prev" id="lightbox-prev" type="button" aria-label="Previous photo"><i class="ri-arrow-left-s-line" aria-hidden="true"></i></button>
+      <button class="lightbox__btn lightbox__next" id="lightbox-next" type="button" aria-label="Next photo"><i class="ri-arrow-right-s-line" aria-hidden="true"></i></button>
+
+      <figure class="lightbox__figure">
+         <img class="lightbox__img" id="lightbox-img" src="" alt="">
+         <figcaption class="lightbox__meta">
+            <span class="lightbox__caption script" id="lightbox-caption"></span>
+            <span class="lightbox__count" id="lightbox-count"></span>
+         </figcaption>
+      </figure>
+   </div>
+
+   <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js?v=3"></script>
+</body>
+</html>
